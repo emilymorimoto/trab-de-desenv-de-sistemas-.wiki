@@ -24,7 +24,7 @@ Moradores, Síndicos, Zeladores, Porteiros, Proprietários e funcionários terce
 
 5.Descreva, em linhas gerais, quais as principais etapas necessárias para construir este produto:
 
-Definição de funcionalidades: o aplicativo dá a opção de executar ações como:  pagar contas de água, contas de luz, aluguel, comunicação com outros moradores, situação de projetos (reformas e manutenção);
+-Definição de funcionalidades: o aplicativo dá a opção de executar ações como:  pagar contas de água, contas de luz, aluguel, comunicação com outros moradores, situação de projetos (reformas e manutenção);
 
 -Definição do tipo de sistema (aplicativo);
 
