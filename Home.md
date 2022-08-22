@@ -1,6 +1,8 @@
 ALUNOS:
 EMILY YUKARI MORIMOTO 32244355
+
 SOFIA MARIA MARQUES GONCALVES 32248921
+
 LEONARDO MEDEIROS SILVA APARICIO 32223617
 
 
@@ -38,6 +40,7 @@ Definição de funcionalidades: o aplicativo dá a opção de executar ações c
 Praticidade, rapidez, organização, utilidade e adaptabilidade. (Afinal cada condomínio é diferente necessitando de alteração em nosso sistema);
 
 8.Avalie os riscos:
+
 Dificuldade de se encontrar no mercado, pouca experiência com esse tipo de sistema e a necessidade de manutenção diferente para cada condomínio.
 
 LINK DA IMAGEM DO GERENCIAMENTO DE PROJETO:
