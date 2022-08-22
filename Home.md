@@ -17,20 +17,29 @@ Aplicação que permite aos moradores relatarem seus problemas e se comunicarem 
 Moradores, Síndicos, Zeladores, Porteiros, Proprietários e funcionários terceirizados.
 
 5.Descreva, em linhas gerais, quais as principais etapas necessárias para construir este produto:
+
 Definição de funcionalidades: o aplicativo dá a opção de executar ações como:  pagar contas de água, contas de luz, aluguel, comunicação com outros moradores, situação de projetos (reformas e manutenção);
+
 -Definição do tipo de sistema (aplicativo);
+
 -Quem irá utilizá-lo (pessoas envolvidas na organização de um condomínio e moradores);
+
 -Como iremos construí-lo (tanto a parte visual quanto sua organização);
+
 -Para quem iremos vender;
+
 -Qual sistema será necessário para salvar dados dos clientes.
+
 
 6.Descreva quais recursos a equipe dispõe para este desenvolvimento:
 
 7. Identifique os principais critérios de qualidade para o produto:
+
 Praticidade, rapidez, organização, utilidade e adaptabilidade. (Afinal cada condomínio é diferente necessitando de alteração em nosso sistema);
 
 8.Avalie os riscos:
 Dificuldade de se encontrar no mercado, pouca experiência com esse tipo de sistema e a necessidade de manutenção diferente para cada condomínio.
 
 LINK DA IMAGEM DO GERENCIAMENTO DE PROJETO:
+
 https://www.canva.com/design/DAFJ46-Qb4o/tYD4N5BGl3fzJ2A3qAzoBg/edit
