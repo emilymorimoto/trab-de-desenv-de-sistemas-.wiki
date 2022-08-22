@@ -18,11 +18,11 @@ Moradores, Síndicos, Zeladores, Porteiros, Proprietários e funcionários terce
 
 5.Descreva, em linhas gerais, quais as principais etapas necessárias para construir este produto:
 Definição de funcionalidades: o aplicativo dá a opção de executar ações como:  pagar contas de água, contas de luz, aluguel, comunicação com outros moradores, situação de projetos (reformas e manutenção);
-Definição do tipo de sistema (aplicativo);
-Quem irá utilizá-lo (pessoas envolvidas na organização de um condomínio e moradores);
-Como iremos construí-lo (tanto a parte visual quanto sua organização);
-Para quem iremos vender;
-Qual sistema será necessário para salvar dados dos clientes.
+-Definição do tipo de sistema (aplicativo);
+-Quem irá utilizá-lo (pessoas envolvidas na organização de um condomínio e moradores);
+-Como iremos construí-lo (tanto a parte visual quanto sua organização);
+-Para quem iremos vender;
+-Qual sistema será necessário para salvar dados dos clientes.
 
 6.Descreva quais recursos a equipe dispõe para este desenvolvimento:
 
