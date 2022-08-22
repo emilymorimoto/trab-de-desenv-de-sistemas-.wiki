@@ -7,15 +7,19 @@ LEONARDO MEDEIROS SILVA APARICIO 32223617
 
 
 1. O problema ou oportunidade percebida:
+
  A falta de um aplicativo para organizar, comunicar e resolver problemas  relacionados a condomínios com um grande volume de moradores. Automação de tarefas manuais.
 
 2. A razão ou justificativa para esta demanda:
+
  Percebemos que muitos condomínios grandes não têm um sistema bom, ou às vezes apropriado para comunicação entre moradores e condomínio, alguns acabam usando ainda o e-mail como forma de organização e comunicação, coisa que pode não ser prática e viável. Também há a necessidade de organização para controle de pagamento do  condomínio; área destinada a reclamações, sugestões, reservas de áreas de lazer e  avisos. 
 
 3. A descrição sucinta do produto de software que será produzido:
+
 Aplicação que permite aos moradores relatarem seus problemas e se comunicarem com a administração de seu prédio de forma rápida, além de melhorar a organização por parte dessa administradora. 
 
 4. Identifique os clientes, usuários e demais envolvidos/impactados com o produto:
+
 Moradores, Síndicos, Zeladores, Porteiros, Proprietários e funcionários terceirizados.
 
 5.Descreva, em linhas gerais, quais as principais etapas necessárias para construir este produto:
